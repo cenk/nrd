@@ -1,7 +1,7 @@
 # Newly Registered Domains (Last 10 days)
 # https://github.com/cenk/nrd
 # This file was generated from WhoisDS.com free NRD database
-# Last update: 16 Dec 2026 02:49:36 UTC
+# Last update: 16 Dec 2026 17:48:49 UTC
 # Domains: 699,325
 0-4-e3-x5iwl7.wtf
 0-okms66y119w8co9m-w.world

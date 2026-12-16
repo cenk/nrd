@@ -1,7 +1,7 @@
 # Newly Registered Domains (Last 30 days)
 # https://github.com/cenk/nrd
 # This file was generated from WhoisDS.com free NRD database
-# Last update: 16 Dec 2026 02:49:40 UTC
+# Last update: 16 Dec 2026 17:48:52 UTC
 # Domains: 2,094,313
 0--j.com
 0-0-0-0.com
